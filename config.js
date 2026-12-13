@@ -5,5 +5,5 @@
   Do not put your number in a public GitHub issue or commit message.
 */
 window.SITE_CONFIG = {
-  whatsappNumber: "9101715361"
+  whatsappNumber: "919101715361"
 };
